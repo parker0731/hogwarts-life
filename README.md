@@ -1,2 +1,2 @@
-
+Hogwarts Life Simulator
 
